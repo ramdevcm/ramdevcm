@@ -19,4 +19,4 @@
 
 #### Elsewhere
 
-[X / Twitter](https://twitter.com/ramdevcm) · [GitLab](https://gitlab.com/ramdevcm) · [Instagram](https://www.instagram.com/ramdev.__/) · ramdevcm@gmail.com
+[GitLab](https://gitlab.com/ramdevcm) · [Instagram](https://www.instagram.com/ramdev.__/) · ramdevcm@gmail.com
