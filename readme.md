@@ -1,10 +1,10 @@
 ### Hi, I'm Ramdev 👋
 
-**Senior SRE / DevOps / Platform Engineer** in Bengaluru. I build AWS and Kubernetes platforms for fintech, take infrastructure from zero to general availability, then keep it fast, safe and cheap.
+**Senior SRE / DevOps / Platform Engineer** in Bengaluru. I build AWS and Kubernetes platforms at scale, take infrastructure from zero to general availability, then keep it fast, safe and cheap.
 
 🌐 **Portfolio:** [ramdev.wtf](https://ramdev.wtf) · 📄 [Resume](https://ramdev.wtf/Ramdev_CM_Resume.pdf) · 📚 [Notes](https://ramdev.wtf/mypreps/) · 💼 [LinkedIn](https://www.linkedin.com/in/ramdevcm/)
 
-🟢 Open to roles, available to join immediately.
+🟢 Available immediately for full-time roles (Bengaluru or remote) and consulting engagements.
 
 #### Highlights
 
